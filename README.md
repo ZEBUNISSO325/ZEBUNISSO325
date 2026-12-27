@@ -1,6 +1,6 @@
 <!-- README.md -->
 <p align="center">
-  <<img src="photo.jpg" width="120" alt="Аватар"/>
+  <img src="photo.jpg" width="120" alt="Аватар"/>
 </p>
 
 # Привет, я Шарипова Зебуниссо 👋
