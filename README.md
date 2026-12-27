@@ -1,6 +1,6 @@
 <!-- README.md -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zebunisso325/zebunisso325/main/images/avatar.png" width="120" alt="Аватар Зебуниссо"/>
+  <<img src="photo.jpg" width="120" alt="Аватар"/>
 </p>
 
 # Привет, я Шарипова Зебуниссо 👋
